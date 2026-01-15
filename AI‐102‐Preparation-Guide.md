@@ -40,6 +40,4 @@ Explore Cognitive Services like Language, Vision, and Speech APIs.
 * Most of the dumps has wrong answers which was mentioned intentionally by third party dumps businesses
 * I have prepared few dumps which has correct answers mentioned as well as mentioning few links as reference
 * Links -
-1. [AI-102StudyGuide/0_AI-questions.md at main · MicrosoftCloudEssentials-LearningHub/AI-102StudyGuide · GitHub](https://github.com/MicrosoftCloudEssentials-LearningHub/AI-102StudyGuide/blob/main/0_AI-questions.md)
-1. [AI-102StudyGuide/1_CV_NLP-questions.md at main · MicrosoftCloudEssentials-LearningHub/AI-102StudyGuide · GitHub](https://github.com/MicrosoftCloudEssentials-LearningHub/AI-102StudyGuide/blob/main/1_CV_NLP-questions.md)
 1. [[Version: 2025-12-20, 211q] Free Actual Microsoft AI-102 Exam Questions, AI-102 Exam Dumps](https://www.freecram.net/torrent/Microsoft.AI-102.v2025-12-20.q211.html)
