@@ -1,5 +1,6 @@
-Welcome to the AI-102-Preparation wiki!
+Welcome to the AI-102-Preparation Guide
 Preparation Resources (Beginner Friendly)
+
 ✅ 1. Microsoft Learn (100% FREE)
 •	This is your primary study guide.
 •	Follow the learning paths under “Designing and Implementing a Microsoft AI Solution.”
